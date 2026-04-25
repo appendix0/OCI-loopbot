@@ -1,0 +1,14 @@
+# Your actual config — copy the .example files, fill in, and keep out of git
+config.env
+tg.env
+
+# Runtime state
+launch.log
+SUCCESS.json
+.tg_offset
+.tg_success_notified
+
+# Editor / OS
+.DS_Store
+*.swp
+__pycache__/
